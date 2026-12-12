@@ -21,7 +21,6 @@ account_id = "c0e6bd9a7249856cb8497e7fe340e7ce"
 APP_ENV = "production"
 SITE_URL = "https://open-teleset.site"
 R2_BUCKET = "open-teleset"
-R2_BUCKET_ASSETS = "open-teleset-assets"
 
 # KV Namespaces
 [[kv_namespaces]]
@@ -37,13 +36,6 @@ id = "b69ac10658364fcfbdf78eed1d4b7f2c"
 binding = "BUCKET"
 bucket_name = "open-teleset"
 
-[[r2_buckets]]
-binding = "BUCKET_PROD"
-bucket_name = "open-teleset-prod"
-
-[[r2_buckets]]
-binding = "BUCKET_ASSETS"
-bucket_name = "open-teleset-assets"
 
 # Secrets (set via: wrangler secret put <NAME>)
 # ORIGIN              — backend URL (Railway/VPS)
