@@ -33,7 +33,8 @@ structlog>=24.4.0
 croniter>=1.3.0
 
 # Observability
-sentry-sdk[fastapi]>=2.20.0
+# The error monitor configures the Sentry v2 privacy options.
+sentry-sdk[fastapi]>=2.20.0,<3
 prometheus-client>=0.21.0
 
 # Storage
